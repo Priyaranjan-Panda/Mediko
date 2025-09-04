@@ -36,6 +36,13 @@ mediko/
 5. **All scripts** are in the `script` folder.
 6. **All images** are in the `images` folder.
 
+---
+
+## 🚀 Deployment
+🔗 [Live Demo on Netlify](https://astonishing-snickerdoodle-36eeb3.netlify.app/components/services)
+
+---
+
 ## Features
 
 - **Home:** Welcome page.
