@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="../images/medical-logo.jpg">
+  <title>Appointments Book - Mediko</title>
+  <link rel="stylesheet" href="../style/styles.css"/>
+</head>
+<body>
+  <header>
+    <img src="../images/medical-logo.jpg" alt="Mediko Logo" class="logo" />
+    <h1>Mediko</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html"><u>Main</u></a></li>
+        <li><a href="home.html"><u>Home</u></a></li>
+        <li><a href="services.html"><u>Services</u></a></li>
+        <li><a href="MedicineRecommendation.html"><u>MedicineRecommendation</u></a></li>
+        <li><a href="yoga.html"><u>Yoga</u></a></li>
+        <li><a href="AppointmentsBook.html"><u>Appointments Book</u></a></li>
+        <li><a href="shop.html">🛒<u> Shop</u></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="AppointmentsBook">
+      <h2>Book Medical Appointments</h2>
+      <section class="hero">
+        <h1>Find Doctors Near You</h1>
+        <p>Book an appointment with the best hospitals and clinics nearby.</p>
+      </section>
+      <section class="search-box1">
+        <input type="text" id="searchInput" placeholder="Search hospital or doctor..." onkeyup="searchHospital()">
+        <div class="results" id="results"></div>
+      </section>
+      <section class="card-container" id="hospitalList">
+        <!-- Hospital cards will be added dynamically -->
+      </section>
+      <!-- Appointment Popup -->
+      <div class="popup" id="popupForm">
+        <div class="popup-content">
+          <h3>Book Appointment</h3>
+          <input type="text" id="patientName" placeholder="Your Name">
+          <input type="date" id="appointmentDate">
+          <button onclick="confirmBooking()">Confirm</button>
+          <br><br>
+          <button onclick="closePopup()">Cancel</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Mediko. All rights reserved.</p>
+  </footer>
+  <script src="../script/appointments.js"></script>
+</body>
+</html>

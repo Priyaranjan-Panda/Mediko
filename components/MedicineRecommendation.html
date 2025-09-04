@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="../images/medical-logo.jpg">
+  <title>Medicine Recommendation - Mediko</title>
+  <link rel="stylesheet" href="../style/styles.css"/>
+</head>
+<body>
+  <header>
+    <img src="../images/medical-logo.jpg" alt="Mediko Logo" class="logo" />
+    <h1>Mediko</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html"><u>Main</u></a></li>
+        <li><a href="home.html"><u>Home</u></a></li>
+        <li><a href="services.html"><u>Services</u></a></li>
+        <li><a href="MedicineRecommendation.html"><u>MedicineRecommendation</u></a></li>
+        <li><a href="yoga.html"><u>Yoga</u></a></li>
+        <li><a href="AppointmentsBook.html"><u>Appointments Book</u></a></li>
+        <li><a href="shop.html">🛒<u> Shop</u></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="MedicineRecommendation">
+      <h2>Disease → Medicine</h2>
+      <input type="text" id="disease" placeholder="Enter disease name">
+      <button onclick="recommendMedicine()">Search</button>
+      <div id="result"></div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Mediko. All rights reserved.</p>
+  </footer>
+  <script src="../script/medicine.js"></script>
+</body>
+</html>
